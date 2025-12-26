@@ -1,0 +1,52 @@
+2025-12-24 15:09:24,565 - INFO - Executing command: command (Count: 1)
+2025-12-24 15:11:13,420 - DEBUG - Verbose mode enabled
+2025-12-24 15:11:13,420 - INFO - Executing command: 3 (Count: 1)
+2025-12-24 15:12:20,831 - DEBUG - Verbose mode enabled
+2025-12-24 15:12:20,831 - INFO - Executing command: start (Count: 1)
+2025-12-24 15:14:02,746 - DEBUG - Verbose mode enabled
+2025-12-24 15:14:02,746 - INFO - Executing command: start (Count: 5)
+2025-12-24 15:14:32,730 - DEBUG - Verbose mode enabled
+2025-12-24 15:14:32,731 - INFO - Executing command: t (Count: 5)
+2025-12-24 15:14:46,004 - DEBUG - Verbose mode enabled
+2025-12-24 15:14:46,004 - INFO - Executing command: tsdf (Count: 5)
+2025-12-24 15:14:53,249 - DEBUG - Verbose mode enabled
+2025-12-24 15:14:53,249 - INFO - Executing command: stop (Count: 5)
+2025-12-24 15:18:47,405 - DEBUG - Verbose mode enabled
+2025-12-24 15:18:47,405 - INFO - Executing command: stop (Count: 5)
+2025-12-24 15:19:06,741 - INFO - Executing command: start (Count: 5)
+2025-12-24 15:19:11,106 - DEBUG - Verbose mode enabled
+2025-12-24 15:19:11,107 - INFO - Executing command: stop (Count: 5)
+2025-12-25 16:42:38,977 - DEBUG - Verbose mode enabled
+2025-12-25 16:42:38,979 - INFO - Executing command: stop (Count: 5)
+2025-12-25 16:42:45,686 - INFO - Executing command: start (Count: 5)
+2025-12-25 17:15:10,205 - INFO - Task 1 added successfully.
+2025-12-25 17:19:16,124 - INFO - Task 2 added successfully.
+2025-12-25 17:20:37,275 - INFO - Task 1 added successfully.
+2025-12-25 17:20:57,022 - INFO - Task 2 added successfully.
+2025-12-25 17:23:11,599 - ERROR - Task already exists.
+2025-12-25 17:30:06,396 - INFO - Task 1 added successfully.
+2025-12-25 17:30:34,349 - INFO - Task 1 updated successfully.
+2025-12-25 17:32:21,236 - INFO - Task 1 updated successfully.
+2025-12-25 17:33:49,010 - INFO - Task 2 added successfully.
+2025-12-25 17:39:30,223 - INFO - Task 1 removed successfully.
+2025-12-25 17:41:09,451 - INFO - Task 1 added successfully.
+2025-12-25 17:41:09,476 - ERROR - Task 'Unique Task' already exists.
+2025-12-25 17:41:09,477 - INFO - Task 1 added successfully.
+2025-12-25 17:41:09,496 - INFO - Task 1 added successfully.
+2025-12-25 17:41:09,514 - INFO - Task 2 added successfully.
+2025-12-25 17:41:09,531 - INFO - Task 1 added successfully.
+2025-12-25 17:41:09,554 - INFO - Task 1 removed successfully.
+2025-12-25 17:49:33,725 - INFO - Task 1 added successfully.
+2025-12-25 17:49:33,738 - ERROR - Task 'Unique Task' already exists.
+2025-12-25 17:49:33,740 - INFO - Task 1 added successfully.
+2025-12-25 17:49:33,758 - INFO - Task 1 added successfully.
+2025-12-25 17:49:33,776 - INFO - Task 2 added successfully.
+2025-12-25 17:49:33,795 - INFO - Task 1 added successfully.
+2025-12-25 17:49:33,812 - INFO - Task 1 removed successfully.
+2025-12-25 17:51:46,085 - INFO - Task 1 added successfully.
+2025-12-25 17:51:46,102 - ERROR - Task 'Unique Task' already exists.
+2025-12-25 17:51:46,104 - INFO - Task 1 added successfully.
+2025-12-25 17:51:46,127 - INFO - Task 1 added successfully.
+2025-12-25 17:51:46,141 - INFO - Task 2 added successfully.
+2025-12-25 17:51:46,160 - INFO - Task 1 added successfully.
+2025-12-25 17:51:46,181 - INFO - Task 1 removed successfully.
